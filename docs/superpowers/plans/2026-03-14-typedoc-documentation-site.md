@@ -217,33 +217,28 @@ git commit -m "Add GitHub Actions workflow for docs deployment"
 
 ---
 
-### Task 5: Enable GitHub Pages (one-time manual step)
+### Task 5: Document the one-time maintainer setup step
 
-This step requires access to the GitHub repository settings. It is performed once by a maintainer with admin access — never again after that.
+**This task requires repo admin access and cannot be completed by a contributor.** Include the instructions below in the PR description so the maintainer can action them when merging.
 
-- [ ] **Step 1: Enable GitHub Pages in repository settings**
+> **Note on GitHub Pages coexistence:** Sindre's organization-level GitHub Pages domain (`sindresorhus.github.io`) is mapped to `sindresorhus.com` via a separate repository. This does not affect project-level Pages. The type-fest docs will be served from `sindresorhus.github.io/type-fest` independently, and the two coexist without conflict.
 
-1. Go to the repository on GitHub
-2. Navigate to **Settings → Pages**
-3. Under **Source**, select **GitHub Actions**
-4. Save
+- [ ] **Step 1: Add the following to the PR description**
 
-- [ ] **Step 2: Trigger the first deployment**
+```
+## Maintainer setup (one-time)
 
-Either push a commit to `main` or manually trigger the workflow:
+After merging, please enable GitHub Pages for this repository:
 
-1. Go to **Actions → Deploy Docs**
-2. Click **Run workflow → Run workflow**
+1. Go to **Settings → Pages**
+2. Under **Source**, select **GitHub Actions**
+3. Save
 
-- [ ] **Step 3: Verify the deployment succeeded**
+The first deployment will trigger automatically on the next push to `main`,
+or you can trigger it manually via **Actions → Deploy Docs → Run workflow**.
 
-1. Watch the workflow run complete (takes ~1-2 minutes)
-2. When complete, the workflow run summary shows the Pages URL
-3. Open the URL and verify:
-   - Home page shows the README content
-   - Sidebar shows all category groups
-   - Search works (try searching `Merge` or `IsNever`)
-   - Clicking a type opens its dedicated page with description and examples
+The docs site will be available at: https://sindresorhus.github.io/type-fest/
+```
 
 ---
 
