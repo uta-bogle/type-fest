@@ -1,0 +1,12 @@
+{
+  "entryPoints": ["index.d.ts"],
+  "out": "docs-site",
+  "name": "type-fest",
+  "readme": "readme.md",
+  "includeVersion": true,
+  "categorizeByGroup": true,
+  "searchInComments": true,
+  "navigationLinks": {
+    "GitHub": "https://github.com/sindresorhus/type-fest"
+  }
+}
