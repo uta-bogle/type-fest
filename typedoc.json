@@ -6,6 +6,7 @@
   "includeVersion": true,
   "categorizeByGroup": true,
   "searchInComments": true,
+  "exclude": ["docs-site/**", "test-d/**"],
   "navigationLinks": {
     "GitHub": "https://github.com/sindresorhus/type-fest"
   }
