@@ -1,5 +1,6 @@
 {
 	"extends": "@sindresorhus/tsconfig",
+	"exclude": ["docs-site"],
 	"compilerOptions": {
 		"noEmit": true,
 		"allowJs": true,
