@@ -29,7 +29,9 @@
 		"test:tsd": "node --max-old-space-size=6144 ./node_modules/.bin/tsd",
 		"test:xo": "node --max-old-space-size=6144 ./node_modules/.bin/xo --ignores=lint-processors/fixtures/**/*.d.ts",
 		"test:linter": "node --test",
-		"test": "run-p test:*"
+		"test": "run-p test:*",
+		"docs": "node --max-old-space-size=6144 ./node_modules/.bin/typedoc",
+		"docs:serve": "npm run docs && npx http-server docs-site -o"
 	},
 	"files": [
 		"index.d.ts",
